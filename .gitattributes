@@ -1,0 +1,6 @@
+* text=auto
+*.txt text eol=lf
+traducao/pt_BR.txt -text
+instalador/arquivos/localization binary
+*.iss text eol=crlf
+instalador/arquivos/game.cfg -text

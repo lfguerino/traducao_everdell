@@ -1,0 +1,27 @@
+TRADUÇÃO PT-BR PARA EVERDELL (Steam) - versão do jogo 2.0.3.1068
+
+O que este instalador faz:
+
+  1. Coloca a tradução no cache de idiomas que o jogo baixa da internet:
+     %USERPROFILE%\AppData\LocalLow\Unity\Dire Wolf Digital_Everdell\localization\
+     (é este arquivo que o jogo realmente usa a partir da versão 2.0)
+
+  2. Coloca a tradução também na pasta do jogo:
+     Everdell\Everdell_Data\StreamingAssets\Localization\win\localization
+     e o arquivo Everdell\Everdell_Data\game.cfg
+
+  3. Faz cópia de segurança de todos os arquivos originais (.bak_original).
+     Ao desinstalar pelo Windows (Configurações > Aplicativos), os originais voltam.
+
+IMPORTANTE:
+
+  - Feche o Everdell antes de instalar.
+  - O menu do jogo não tem opção de Português, então a tradução substitui o idioma
+    INGLÊS. Deixe o jogo em English.
+  - Recomendado: abra o jogo uma vez até o menu principal e feche ANTES de instalar,
+    para que o jogo crie o cache de idiomas.
+  - Quando o jogo for atualizado, ele pode baixar o arquivo de idiomas de novo e voltar
+    ao inglês. Nesse caso, rode este instalador de novo (ou baixe uma versão mais nova
+    da tradução em https://github.com/lfguerino/traducao_everdell/releases).
+
+Tradução feita por fãs, sem vínculo com a Dire Wolf Digital ou a Tabletop Tycoon.
